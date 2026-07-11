@@ -1,0 +1,16 @@
+.conatiner{
+    margin: 40px;
+    padding: 60px;
+}
+
+.heading{
+    color: orangered;
+    text-align: center;
+    font-size: 24px;
+}
+
+.list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
